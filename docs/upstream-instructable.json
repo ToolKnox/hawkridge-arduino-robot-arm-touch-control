@@ -1,0 +1,1091 @@
+{
+    "favorites": 459,
+    "featureFlag": true,
+    "keywords": [
+        "Arduino",
+        "Robotics",
+        "Robotc Arm",
+        "GUI",
+        "App Inventor",
+        "Touchscreen",
+        "Interface",
+        "Bluetooth",
+        "HC05",
+        "MG996R",
+        "Servo",
+        "Servomotor",
+        "SG90",
+        "Fusion 360",
+        "Robot",
+        "Motor",
+        "3D printer",
+        "3D Printing",
+        "Arduino Uno",
+        "Android",
+        "fusion360"
+    ],
+    "commentingEnabled": true,
+    "homePageFeaturedBy": "jessyratfink",
+    "urlString": "Arduino-Robotic-Arm-Controlled-by-Touch-Interface",
+    "downloadUrl": "https://content.instructables.com/FJ1/TWJP/L5JM74Q3/FJ1TWJPL5JM74Q3.jpg",
+    "publishDate": "2022-07-14 05:54:47.0",
+    "usesAutodeskSoftware": true,
+    "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/",
+    "title": "Arduino Robotic Arm Controlled by Touch Interface",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": [
+        "internal",
+        "fusion360"
+    ],
+    "supplies": "<ul>\n <li>Square aluminum tube (25mm * 25mm * 1,5mm)<\/li>\n <li>A fairly powerful power supply (2.5A * 5 motors (but you won't be using them all at the same time)<\/li>\n <li>Any Arduino board (I used Arduino UNO)<\/li>\n <li>HC05 Bluetooth module<\/li>\n <li>One SG90 Servo Motor (I got the one with metal gears)<\/li>\n <li>5x MG996R Servomotors (more powerful than SG90)<\/li>\n <li>Wooden platform (for stability)<\/li>\n <li>Junction box (for electrical connections)<\/li>\n<\/ul>",
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "F4IPKKRL5JM74PW.jpg",
+        "modifiedDate": "2022-07-14 04:16:56.0",
+        "width": 4000,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/FJ1/TWJP/L5JM74Q3/FJ1TWJPL5JM74Q3.jpg",
+        "imageNotes": [],
+        "id": "FJ1TWJPL5JM74Q3",
+        "height": 3333
+    },
+    "maxStepsAllowed": 151,
+    "id": "EHB3WB5L5JM74P6",
+    "editVersion": 170,
+    "homePageFeaturedDate": "2022-07-14 06:21:27.0",
+    "views": 103722,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "jessyratfink",
+    "comments": 53,
+    "finalistContestEntries": [{
+        "onlyUS": false,
+        "bannerUrlMedium": "https://content.instructables.com/FGT/1QIK/L4CQYAYI/FGT1QIKL4CQYAYI.jpg",
+        "urlString": "rc2022",
+        "bannerUrl": "https://content.instructables.com/FGT/1QIK/L4CQYAYI/FGT1QIKL4CQYAYI.jpg",
+        "bannerFileId": "FGT1QIKL4CQYAYI",
+        "title": "Remote Control Contest",
+        "locale": "en_US",
+        "type": "CONTEST",
+        "studentPrizeCount": 0,
+        "prizeCount": 21,
+        "bannerUrlLarge": "https://content.instructables.com/FGT/1QIK/L4CQYAYI/FGT1QIKL4CQYAYI.jpg",
+        "prizeLevel": "Judges Prize",
+        "studentOnly": false,
+        "indexTags": ["internal"],
+        "bannerUrlSmall": "https://content.instructables.com/FGT/1QIK/L4CQYAYI/FGT1QIKL4CQYAYI.jpg",
+        "hasAppleProducts": false,
+        "id": "VLKP46HL3A61LCZ",
+        "state": "closed",
+        "deadline": "2022-08-15 23:59:00",
+        "startDate": "2022-06-20 00:00:00",
+        "resourceType": "InstructablesContest"
+    }],
+    "author": {
+        "website": {
+            "title": "Visit My Youtube Channel",
+            "url": "http://www.youtube.com/c/3DMarz"
+        },
+        "downloadUrl": "https://content.instructables.com/FON/SGNE/KY1JZATT/FONSGNEKY1JZATT.jpg",
+        "about": "Not much to say, just another guy who likes to build electronic stuff",
+        "socialHandles": [
+            {
+                "handle": "3D Marz",
+                "title": "YouTube"
+            },
+            {
+                "handle": "mauri.scio",
+                "title": "Instagram"
+            }
+        ],
+        "id": "MRDXRNMK84NHHGL",
+        "screenName": "Maurizio Miscio",
+        "isAdmin": false,
+        "followersCount": 139,
+        "recent": [
+            {
+                "urlString": "Accendiamo-La-LUCE-Con-Il-TELECOMANDO-Della-TELEVI",
+                "downloadUrl": "https://content.instructables.com/FYA/8L7Y/LRDIAHQX/FYA8L7YLRDIAHQX.jpg",
+                "title": "Accendiamo La LUCE Con Il TELECOMANDO Della TELEVISIONE - Controllare Un RELÈ Con ARDUINO E IR"
+            },
+            {
+                "urlString": "How-to-Add-Separate-USB-Power-Supply-to-an-Externa",
+                "downloadUrl": "https://content.instructables.com/FWW/5N8I/LBAT7JQ5/FWW5N8ILBAT7JQ5.png",
+                "title": "How to Add Separate USB Power Supply to an External Hard Drive"
+            },
+            {
+                "urlString": "Come-Aggiungere-USB-Separata-Per-LALIMENTAZIONE-Di",
+                "downloadUrl": "https://content.instructables.com/FAY/TY6A/LBAT0YJ9/FAYTY6ALBAT0YJ9.png",
+                "title": "Come Aggiungere USB Separata Per L'ALIMENTAZIONE Di Un Hard Disk Esterno"
+            },
+            {
+                "urlString": "Programming-RASPBERRY-PI-PICO-With-ARDUINO-IDE-How",
+                "downloadUrl": "https://content.instructables.com/FYO/NG4S/LAXY0C3X/FYONG4SLAXY0C3X.png",
+                "title": "Programming RASPBERRY PI PICO With ARDUINO IDE-How Not to Give Up C Language on Raspberry Pico"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 114,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06777.jpg",
+                    "modifiedDate": "2022-07-14 04:16:37.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F4I/PKKR/L5JM74PW/F4IPKKRL5JM74PW.jpg",
+                    "imageNotes": [],
+                    "id": "F4IPKKRL5JM74PW",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06767.jpg",
+                    "modifiedDate": "2022-07-14 04:22:13.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FY4/CHY3/L5JM74RC/FY4CHY3L5JM74RC.jpg",
+                    "imageNotes": [],
+                    "id": "FY4CHY3L5JM74RC",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06766.jpg",
+                    "modifiedDate": "2022-07-14 04:21:53.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FX7/C85Y/L5JM74RB/FX7C85YL5JM74RB.jpg",
+                    "imageNotes": [],
+                    "id": "FX7C85YL5JM74RB",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06776.jpg",
+                    "modifiedDate": "2022-07-14 04:20:48.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FW1/C583/L5JM74R7/FW1C583L5JM74R7.jpg",
+                    "imageNotes": [],
+                    "id": "FW1C583L5JM74R7",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06750.jpg",
+                    "modifiedDate": "2022-07-14 04:21:04.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBV/M5NC/L5JM74R8/FBVM5NCL5JM74R8.jpg",
+                    "imageNotes": [],
+                    "id": "FBVM5NCL5JM74R8",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06751.jpg",
+                    "modifiedDate": "2022-07-14 04:21:20.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9A/IPKI/L5JM74R9/F9AIPKIL5JM74R9.jpg",
+                    "imageNotes": [],
+                    "id": "F9AIPKIL5JM74R9",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06753.jpg",
+                    "modifiedDate": "2022-07-14 04:21:37.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FXB/KTK6/L5JM74RA/FXBKTK6L5JM74RA.jpg",
+                    "imageNotes": [],
+                    "id": "FXBKTK6L5JM74RA",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/j-lX9l9-Di4?feature=oembed\" title=\"How I built a ROBOTIC ARM with ARDUINO and TOUCH INTERFACE - How It Works, How It's Done\" width=\"1024\"><\/iframe>",
+                    "downloadUrl": "https://content.instructables.com/FQF/U8RB/L6KRM0QS/FQFU8RBL6KRM0QS.jpg",
+                    "imageNotes": [],
+                    "embedAuthor": "3D Marz",
+                    "embedType": "VIDEO",
+                    "name": "How I built a ROBOTIC ARM with ARDUINO and TOUCH INTERFACE - How It Works, How It's Done",
+                    "modifiedDate": "2022-08-08 07:29:20.0",
+                    "width": 480,
+                    "mosaic": false,
+                    "id": "FQFU8RBL6KRM0QS",
+                    "embedResourceUrl": "https://www.youtube.com/watch?v=j-lX9l9-Di4",
+                    "embedHost": "YouTube",
+                    "height": 360
+                }
+            ],
+            "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/",
+            "id": "SK0Y32ML5JM7ANK",
+            "title": "Arduino Robotic Arm Controlled by Touch Interface",
+            "body": "<p>Hello. Today I'm here to see with you how I built a robotic arm with Arduino and a graphic touch interface.<\/p><p><br><\/p><p>I want to say that for me this is not a simple mixture of various components that build a finished object together but it is something much more, a real project that started from an idea born from my passion months ago and ends today with the publication of this article.<\/p><p><br><\/p><p>Thanks to the graphic interface it is possible not only to move the various joints in all possible directions but also to program the movements to be performed repeatedly<\/p><p><br><\/p><p>But now, get comfortable and let's see what we need to make it!<\/p>",
+            "url": "https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 47,
+            "files": [{
+                "image": false,
+                "embedHtmlCode": "<iframe width=\"725\" height=\"453\" src=\"https://gmail874589.autodesk360.com/shares/public/SH35dfcQT936092f0e43b9558c89c0bfa594\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"><\/iframe>",
+                "embedType": "RICH",
+                "name": "Braccio Robotico Finale",
+                "modifiedDate": "2022-07-14 04:26:25.0",
+                "id": "FOX10C6L5JM74V9",
+                "embedResourceUrl": "https://a360.co/3IxwtIU",
+                "embedHost": "Fusion 360"
+            }],
+            "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step1/The-Design-and-the-3D-Model/",
+            "id": "SM3IFERL5JM7ANT",
+            "title": "The Design and the 3D Model",
+            "body": "<p>Thanks to this magical Fusion 360 window, you can observe the 3D model of the robotic arm that I had to draw and design long before the entire construction phase began to avoid errors<\/p><p><br><\/p><p>Starting from the end, I want to retrace all the design choices made:<\/p>",
+            "url": "https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step1/The-Design-and-the-3D-Model/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 123,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "BraccioRobotico-06754.jpg",
+                "modifiedDate": "2022-07-14 04:27:18.0",
+                "width": 5000,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FL1/5MMJ/L5JM74VZ/FL15MMJL5JM74VZ.jpg",
+                "imageNotes": [],
+                "id": "FL15MMJL5JM74VZ",
+                "height": 3333
+            }],
+            "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step2/The-Gripper/",
+            "id": "S1ZDC6WL5JM7ANW",
+            "title": "The Gripper",
+            "body": "<p>The gripper, which has been placed at the end of everything, has a not new design that I have already found in many mechanical grippers on sites such as Thingiverse (well-known platform for finding 3D models online) and that I redesigned, adapting it according to this need.<\/p><p>The Clapm is printed all in a few pieces and it is possible to assemble it only thanks to the 3 mm nuts and bolts.&nbsp;Once assembled it was enough to bring the servo to the \"0 degrees\" position and, keeping the clamp open, position the servo underneath, tighten all the screws and that's it.<\/p><p>I then screwed the gripper to the wrist with four screws to the rotating plate of the wrist angle servo motor.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step2/The-Gripper/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 288,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06757.jpg",
+                    "modifiedDate": "2022-07-14 04:30:05.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FB3/QIAU/L5JM74Z0/FB3QIAUL5JM74Z0.jpg",
+                    "imageNotes": [],
+                    "id": "FB3QIAUL5JM74Z0",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06755.jpg",
+                    "modifiedDate": "2022-07-14 04:30:20.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9Q/VSGM/L5JM74Z1/F9QVSGML5JM74Z1.jpg",
+                    "imageNotes": [],
+                    "id": "F9QVSGML5JM74Z1",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06756.jpg",
+                    "modifiedDate": "2022-07-14 04:29:52.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FC7/KEG3/L5JM74YZ/FC7KEG3L5JM74YZ.jpg",
+                    "imageNotes": [],
+                    "id": "FC7KEG3L5JM74YZ",
+                    "height": 3333
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "Dima fori braccio.dwg",
+                    "modifiedDate": "2022-07-14 04:34:27.0",
+                    "downloadUrl": "https://content.instructables.com/FW3/3L69/L5JM755C/FW33L69L5JM755C.dwg",
+                    "id": "FW33L69L5JM755C"
+                }
+            ],
+            "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step3/The-Wrist-angle-and-Rotation/",
+            "id": "SLMDH98L5JM7ANZ",
+            "title": "The Wrist (angle and Rotation)",
+            "body": "<p>For the movement of the wrist, the arm needs two motors: one for the angle of the wrist and one for the rotation of the wrist (one that moves it up and down and one that rotates it clockwise or counterclockwise).<\/p><p>For the seat of the first engine, it was necessary to create a seat in the square aluminum tube to make the rear part of the engine come out.&nbsp;The motor (like all motors except for the base and wrist rotation) is mounted with two adapters.<\/p><p>I have made these two adapters in Fusion 360 and with the 3D printer.&nbsp;It was enough to screw the motor to the adapters with four bolts and then mount the adapters laterally to the aluminum profiles (with a special template for the holes that I leave you in the files)<\/p><p>In addition to this it was necessary to drill a hole of 22mm in diameter (same internal dimension of the aluminum profile) to bring out the motor plate which I screwed to the gripper with four screws.<\/p><p>For the second engine (that of the rotation of the wrist) it was much more complex.&nbsp;In fact, it was necessary to mount the motor in such a way that it was directed towards the outside and not towards one side of the aluminum profile.<\/p><p>For this reason, I designed an adapter that \"embraced\" only two sides of the aluminum square so that the space of the two removed sides was dedicated to house the motor vertically.<\/p><p>The plate of the second motor (wrist rotation) is then screwed to another 3D printed adapter that embraces the aluminum profile (the one more at the end) that holds the last two motors at the end.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step3/The-Wrist-angle-and-Rotation/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 117,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06759.jpg",
+                    "modifiedDate": "2022-07-14 04:34:58.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRP/63Y5/L5JM75BO/FRP63Y5L5JM75BO.jpg",
+                    "imageNotes": [],
+                    "id": "FRP63Y5L5JM75BO",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06758.jpg",
+                    "modifiedDate": "2022-07-14 04:35:19.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F59/Y14T/L5JM75F7/F59Y14TL5JM75F7.jpg",
+                    "imageNotes": [],
+                    "id": "F59Y14TL5JM75F7",
+                    "height": 3333
+                }
+            ],
+            "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step4/The-Elbow/",
+            "id": "SW1N696L5JM7AO5",
+            "title": "The Elbow",
+            "body": "<p>To make the elbow joint I had to insert the motor in the final part of the aluminum profile (with the same technique as for the wrist angle) and I had to connect the rotating plate of the motor to the other aluminum profile with the four screws supplied with the motor (which are used for the assembly of the motor but are also good for the plate).<\/p><p>To screw the motor plate to the aluminum profile that constitutes the forearm, I made some holes in the part near the motor and larger holes in the external part (the ones you see in the photo) in order to let the screwdriver in and screw in the screws.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step4/The-Elbow/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 171,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06763.jpg",
+                    "modifiedDate": "2022-07-14 04:38:23.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYA/4DMP/L5JM75ZE/FYA4DMPL5JM75ZE.jpg",
+                    "imageNotes": [],
+                    "id": "FYA4DMPL5JM75ZE",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06761.jpg",
+                    "modifiedDate": "2022-07-14 04:38:09.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQQ/KO5S/L5JM75ZB/FQQKO5SL5JM75ZB.jpg",
+                    "imageNotes": [],
+                    "id": "FQQKO5SL5JM75ZB",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06769.jpg",
+                    "modifiedDate": "2022-07-14 04:38:37.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FCV/23L4/L5JM75ZF/FCV23L4L5JM75ZF.jpg",
+                    "imageNotes": [],
+                    "id": "FCV23L4L5JM75ZF",
+                    "height": 3333
+                }
+            ],
+            "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step5/The-Shoulder/",
+            "id": "SHVZW4SL5JM7AO9",
+            "title": "The Shoulder",
+            "body": "<p>To connect the shoulder to the rotating base I preferred to insert the motor in the arm (not forearm) rather than in the base but it is just a choice, in practice nothing changes (not even in terms of balance and counterweight).<\/p><p>To mount it, same technique: I make a cut in the back of the aluminum to let the end of the motor come out, I make the exit hole of the motor plate and then I mount the motor with the two 3D printed adapters.<\/p><p>The forearm is mounted to the shoulder which is connected to the rotating base with another small piece of aluminum profile which is embraced on three sides by the rotating base so that it can remain stationary.<\/p><p>As you can see from the photos, the motor of the forearm (shoulder) is aided with a series of springs that exert a counter force since, without these, the motor would have to lift the whole arm by itself making a giant effort as well as useless.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step5/The-Shoulder/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 159,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06764.jpg",
+                    "modifiedDate": "2022-07-14 04:41:40.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJ0/755M/L5JM765I/FJ0755ML5JM765I.jpg",
+                    "imageNotes": [],
+                    "id": "FJ0755ML5JM765I",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06774.jpg",
+                    "modifiedDate": "2022-07-14 04:41:25.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FGN/DJQY/L5JM765H/FGNDJQYL5JM765H.jpg",
+                    "imageNotes": [],
+                    "id": "FGNDJQYL5JM765H",
+                    "height": 3333
+                }
+            ],
+            "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step6/The-Rotating-Base/",
+            "id": "SBFAMXCL5JM7AOE",
+            "title": "The Rotating Base",
+            "body": "<p>The last motor to mount is the one that controls the rotation of the entire mechanical arm on the vertical axis.<\/p><p>It was enough to insert the motor in the appropriate seat designed and then 3D printed (fixed base) and then I had to screw the rotating plate of the motor to the rotating base (which supports the whole arm).<\/p><p>Regarding the fixed and rotating base, I wanted the rotating base to lean against the fixed one on a thickness of four millimeters, leaving a thread of air to avoid friction.<\/p><p>This design choice allows the rotating base to rest on the four millimeters thick of the fixed base when the weight inclines in that direction.&nbsp;Thanks to the little air left between the rotating base and the fixed base, the motor plate does not twist.<\/p><p>In the fixed base there is a hole that passes all the wires to the junction box where all the electronics are housed.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step6/The-Rotating-Base/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 69,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06739.jpg",
+                    "modifiedDate": "2022-07-14 04:44:43.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F72/9V00/L5JM769G/F729V00L5JM769G.jpg",
+                    "imageNotes": [],
+                    "id": "F729V00L5JM769G",
+                    "height": 3333
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FOR/5SSM/L5JM77IT/forge-derivs/abc7eed61/Fixed-Base-x1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Fixed-Base-x1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-07-14 04:55:09.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FMA/YUF6/L5JM60X7/FMAYUF6L5JM60X7.png",
+                        "imageNotes": [],
+                        "id": "FMAYUF6L5JM60X7",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Fixed Base x1.stl",
+                    "modifiedDate": "2022-07-14 04:54:40.0",
+                    "downloadUrl": "https://content.instructables.com/FOR/5SSM/L5JM77IT/FOR5SSML5JM77IT.stl",
+                    "id": "FOR5SSML5JM77IT",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FOR/5SSM/L5JM77IT/FOR5SSML5JM77IT.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FSF/TI54/L5JM77IU/forge-derivs/d1b660611/Wrist-Rotation-Adapter-x1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Wrist-Rotation-Adapter-x1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-07-14 04:55:15.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FMY/UIR2/L5JM5WP3/FMYUIR2L5JM5WP3.png",
+                        "imageNotes": [],
+                        "id": "FMYUIR2L5JM5WP3",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Wrist Rotation Adapter x1.stl",
+                    "modifiedDate": "2022-07-14 04:54:41.0",
+                    "downloadUrl": "https://content.instructables.com/FSF/TI54/L5JM77IU/FSFTI54L5JM77IU.stl",
+                    "id": "FSFTI54L5JM77IU",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FSF/TI54/L5JM77IU/FSFTI54L5JM77IU.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F9F/UNFO/L5JM77IV/forge-derivs/f05a2eef1/Rotating-Base-x1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Rotating-Base-x1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-07-14 04:55:29.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F0K/ZNVN/L5JM7E8B/F0KZNVNL5JM7E8B.png",
+                        "imageNotes": [],
+                        "id": "F0KZNVNL5JM7E8B",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Rotating Base x1.stl",
+                    "modifiedDate": "2022-07-14 04:54:42.0",
+                    "downloadUrl": "https://content.instructables.com/F9F/UNFO/L5JM77IV/F9FUNFOL5JM77IV.stl",
+                    "id": "F9FUNFOL5JM77IV",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F9F/UNFO/L5JM77IV/F9FUNFOL5JM77IV.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FMP/ATZG/L5JM77IW/forge-derivs/bb40e20f1/Wrist-Rotation-Motor-Adapter-x1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Wrist-Rotation-Motor-Adapter-x1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-07-14 04:55:34.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FJ7/U3EM/L5JM60X9/FJ7U3EML5JM60X9.png",
+                        "imageNotes": [],
+                        "id": "FJ7U3EML5JM60X9",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Wrist Rotation Motor Adapter x1.stl",
+                    "modifiedDate": "2022-07-14 04:54:43.0",
+                    "downloadUrl": "https://content.instructables.com/FMP/ATZG/L5JM77IW/FMPATZGL5JM77IW.stl",
+                    "id": "FMPATZGL5JM77IW",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FMP/ATZG/L5JM77IW/FMPATZGL5JM77IW.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FIN/NP8G/L5JM77IX/forge-derivs/5afae9571/Motor-Side-Wrist-Rotation-Adapter--x1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Motor-Side-Wrist-Rotation-Adapter--x1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-07-14 04:55:37.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F3U/LPEN/L5JM60XB/F3ULPENL5JM60XB.png",
+                        "imageNotes": [],
+                        "id": "F3ULPENL5JM60XB",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Motor Side Wrist Rotation Adapter  x1.stl",
+                    "modifiedDate": "2022-07-14 04:54:43.0",
+                    "downloadUrl": "https://content.instructables.com/FIN/NP8G/L5JM77IX/FINNP8GL5JM77IX.stl",
+                    "id": "FINNP8GL5JM77IX",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FIN/NP8G/L5JM77IX/FINNP8GL5JM77IX.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FQM/JLU6/L5JM77IY/forge-derivs/00ed0c211/Gripper-pt1--x1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Gripper-pt1--x1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-07-14 04:55:36.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FL3/ELRB/L5JM70I3/FL3ELRBL5JM70I3.png",
+                        "imageNotes": [],
+                        "id": "FL3ELRBL5JM70I3",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Gripper pt1  x1.stl",
+                    "modifiedDate": "2022-07-14 04:54:44.0",
+                    "downloadUrl": "https://content.instructables.com/FQM/JLU6/L5JM77IY/FQMJLU6L5JM77IY.stl",
+                    "id": "FQMJLU6L5JM77IY",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FQM/JLU6/L5JM77IY/FQMJLU6L5JM77IY.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FGD/DAEI/L5JM77IZ/forge-derivs/9e4baef51/Motors-Adapter-x6.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Motors-Adapter-x6.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-07-14 04:55:36.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FEJ/KMGU/L5JM60XA/FEJKMGUL5JM60XA.png",
+                        "imageNotes": [],
+                        "id": "FEJKMGUL5JM60XA",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Motors Adapter x6.stl",
+                    "modifiedDate": "2022-07-14 04:54:44.0",
+                    "downloadUrl": "https://content.instructables.com/FGD/DAEI/L5JM77IZ/FGDDAEIL5JM77IZ.stl",
+                    "id": "FGDDAEIL5JM77IZ",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FGD/DAEI/L5JM77IZ/FGDDAEIL5JM77IZ.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FK2/PZG1/L5JM77J0/forge-derivs/4b7702551/Gripper-pt2--x1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Gripper-pt2--x1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-07-14 04:55:38.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FTY/GNKD/L5JM5SSX/FTYGNKDL5JM5SSX.png",
+                        "imageNotes": [],
+                        "id": "FTYGNKDL5JM5SSX",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Gripper pt2  x1.stl",
+                    "modifiedDate": "2022-07-14 04:54:45.0",
+                    "downloadUrl": "https://content.instructables.com/FK2/PZG1/L5JM77J0/FK2PZG1L5JM77J0.stl",
+                    "id": "FK2PZG1L5JM77J0",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FK2/PZG1/L5JM77J0/FK2PZG1L5JM77J0.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FEL/1F7N/L5JM77J1/forge-derivs/d6fbaa0b1/Gripper-pt3-x1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Gripper-pt3-x1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-07-14 04:55:38.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FLB/PQB6/L5JM6PRE/FLBPQB6L5JM6PRE.png",
+                        "imageNotes": [],
+                        "id": "FLBPQB6L5JM6PRE",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Gripper pt3 x1.stl",
+                    "modifiedDate": "2022-07-14 04:54:45.0",
+                    "downloadUrl": "https://content.instructables.com/FEL/1F7N/L5JM77J1/FEL1F7NL5JM77J1.stl",
+                    "id": "FEL1F7NL5JM77J1",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FEL/1F7N/L5JM77J1/FEL1F7NL5JM77J1.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FG9/Z27I/L5JM77J2/forge-derivs/d423c2c11/Gripper-pt4--x4.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Gripper-pt4--x4.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-07-14 04:55:38.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FPL/OPQ5/L5JM70I4/FPLOPQ5L5JM70I4.png",
+                        "imageNotes": [],
+                        "id": "FPLOPQ5L5JM70I4",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Gripper pt4  x4.stl",
+                    "modifiedDate": "2022-07-14 04:54:46.0",
+                    "downloadUrl": "https://content.instructables.com/FG9/Z27I/L5JM77J2/FG9Z27IL5JM77J2.stl",
+                    "id": "FG9Z27IL5JM77J2",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FG9/Z27I/L5JM77J2/FG9Z27IL5JM77J2.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FWP/5CA2/L5JM77J3/forge-derivs/1c79e96b1/Gripper-pt5--x2.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Gripper-pt5--x2.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-07-14 04:55:38.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FKA/H7Q8/L5JM5WQN/FKAH7Q8L5JM5WQN.png",
+                        "imageNotes": [],
+                        "id": "FKAH7Q8L5JM5WQN",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Gripper pt5  x2.stl",
+                    "modifiedDate": "2022-07-14 04:54:46.0",
+                    "downloadUrl": "https://content.instructables.com/FWP/5CA2/L5JM77J3/FWP5CA2L5JM77J3.stl",
+                    "id": "FWP5CA2L5JM77J3",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FWP/5CA2/L5JM77J3/FWP5CA2L5JM77J3.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F4L/9652/L5JM77J4/forge-derivs/c248b86a1/Cup-with-hole--x1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Cup-with-hole--x1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-07-14 04:55:39.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F6C/EH6X/L5JM70I5/F6CEH6XL5JM70I5.png",
+                        "imageNotes": [],
+                        "id": "F6CEH6XL5JM70I5",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Cup with hole  x1.stl",
+                    "modifiedDate": "2022-07-14 04:54:46.0",
+                    "downloadUrl": "https://content.instructables.com/F4L/9652/L5JM77J4/F4L9652L5JM77J4.stl",
+                    "id": "F4L9652L5JM77J4",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F4L/9652/L5JM77J4/F4L9652L5JM77J4.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F5C/Q7QY/L5JM77J5/forge-derivs/3d4efa331/Cup-x4.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Cup-x4.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-07-14 04:55:39.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FNF/9NBF/L5JM70I6/FNF9NBFL5JM70I6.png",
+                        "imageNotes": [],
+                        "id": "FNF9NBFL5JM70I6",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Cup x4.stl",
+                    "modifiedDate": "2022-07-14 04:54:47.0",
+                    "downloadUrl": "https://content.instructables.com/F5C/Q7QY/L5JM77J5/F5CQ7QYL5JM77J5.stl",
+                    "id": "F5CQ7QYL5JM77J5",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F5C/Q7QY/L5JM77J5/F5CQ7QYL5JM77J5.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe width=\"725\" height=\"453\" src=\"https://gmail874589.autodesk360.com/shares/public/SH35dfcQT936092f0e43a2f7c0346258b2ff\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"><\/iframe>",
+                    "embedType": "RICH",
+                    "name": "Pezzi Singoli Braccio Robotico",
+                    "modifiedDate": "2022-07-14 05:45:50.0",
+                    "id": "F8ZF7S4L5JM7ANJ",
+                    "embedResourceUrl": "https://a360.co/3yAHuo7",
+                    "embedHost": "Fusion 360"
+                }
+            ],
+            "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step7/3D-Printing-of-the-Necessary-Components/",
+            "id": "STRNNHNL5JM7AOI",
+            "title": "3D Printing of the Necessary Components",
+            "body": "<p>The 3D components to be printed are:<\/p><ul><li>Fixed Base x1<\/li><li>Wrist Rotation Adapter x1<\/li><li>Rotating Base x1<\/li><li>Wrist Rotation Motor Adapter x1<\/li><li>Motor Side Wrist Rotation Adapter&nbsp;x1<\/li><li>Gripper pt1&nbsp;x1<\/li><li>Motors Adapter x6<\/li><li>Gripper pt2&nbsp;x1<\/li><li>Gripper pt3 x1<\/li><li>Gripper pt4&nbsp;x4<\/li><li>Gripper pt5&nbsp;x2<\/li><li>Cup with hole&nbsp;x1<\/li><li>Cup x4<\/li><\/ul><p>The number at the end indicates the number of copies to be made for the respective print<\/p>",
+            "url": "https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step7/3D-Printing-of-the-Necessary-Components/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 472,
+            "files": [{
+                "image": true,
+                "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://player.vimeo.com/video/729623991?h=17e567d890&app_id=122963\" title=\"Timelapse costruzione Braccio Robotico.mp4\" width=\"1024\"><\/iframe>",
+                "downloadUrl": "https://content.instructables.com/FC6/CBWW/L5JM77M6/FC6CBWWL5JM77M6.jpg",
+                "imageNotes": [],
+                "embedAuthor": "Maurizio Miscio",
+                "embedType": "VIDEO",
+                "name": "Timelapse costruzione Braccio Robotico.mp4",
+                "modifiedDate": "2022-07-14 04:55:50.0",
+                "width": 960,
+                "mosaic": false,
+                "id": "FC6CBWWL5JM77M6",
+                "embedResourceUrl": "https://vimeo.com/729623991",
+                "embedHost": "Vimeo",
+                "height": 540
+            }],
+            "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step8/Building-the-Arm/",
+            "id": "STRX4FKL5JM7AOZ",
+            "title": "Building the Arm",
+            "body": "<p>Regarding the construction of the robotic arm itself, I don't have much to add to what was said before but let's make a brief summary:<\/p><p>I recommend starting from the end with the assembly of the gripper, which is quite intuitive and simple.&nbsp;Once the caliper is mounted, you will need to mount the SG90 servo in the appropriate space and check that everything moves without friction.<\/p><p>After doing this you will have to build the wrist by cutting a small piece of aluminum (a little longer than the width of the servo) and, after having made the notch for the rear part of the motor and the hole for the rotating ring of the motor, you can mount the wrist angle motor with the two adapters I have attached above.<\/p><p>Once the wrist is composed, you can proceed to screw the gripper to the motor that controls the angle of the wrist.<\/p><p>Once this is done you will have to mount the servo for the rotation of the wrist which has nothing complicated apart from the fact that you have to carve two sides of the aluminum square for a few centimeters in order to leave only two aluminum blades that will support the adapter you need to mount the motor with the ring nut facing the gripper (outside and not to the side)<\/p><p>Between the wrist (as a piece in itself) and the wrist rotation motor I wanted to add another small piece that visually makes the transition from square profile to round profile but it is only a question of aesthetics (so it is optional, if you want you cannot print it)<\/p><p>Finally, to connect the wrist piece to the wrist rotation motor you have to print one of the adapters left in the files that screws onto the wrist piece and screws, on the other side, to the rotating bezel of the motor.<\/p><p>To mount the other two motors, the procedure is the same as that connecting the caliper to the motor at the wrist angle, with the only difference that you will have to drill holes in the aluminum to accommodate the screws that will run through the piece of aluminum and the rotating plate of the motor.<\/p><p>The last piece of aluminum at the base is mounted with 5 bolts (but if you want you can also use less) to the invitation printed in 3d on the rotating base<\/p><p>Last but not least, the motor of the rotating base is fixed on the fixed base (3D printed) in the appropriate seat with four bolts<\/p><p>For convenience I have mounted the fixed base to a larger wooden board (MDF) to give stability to the structure<\/p><p>A junction box must be mounted immediately next to the output of the robotic arm cables to house all the electronics inside.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step8/Building-the-Arm/"
+        },
+        {
+            "stepIndex": 9,
+            "wordCount": 372,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Schema braccio robotico.png",
+                    "modifiedDate": "2022-07-14 04:59:26.0",
+                    "width": 1983,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9C/TSNC/L5JM782Y/F9CTSNCL5JM782Y.png",
+                    "imageNotes": [],
+                    "id": "F9CTSNCL5JM782Y",
+                    "height": 1584
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06748.jpg",
+                    "modifiedDate": "2022-07-14 04:59:52.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FXS/9OF4/L5JM7835/FXS9OF4L5JM7835.jpg",
+                    "imageNotes": [],
+                    "id": "FXS9OF4L5JM7835",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06766.jpg",
+                    "modifiedDate": "2022-07-14 05:00:06.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FCV/S0U2/L5JM783A/FCVS0U2L5JM783A.jpg",
+                    "imageNotes": [],
+                    "id": "FCVS0U2L5JM783A",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06773.jpg",
+                    "modifiedDate": "2022-07-14 04:59:37.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FHD/GXH4/L5JM7831/FHDGXH4L5JM7831.jpg",
+                    "imageNotes": [],
+                    "id": "FHDGXH4L5JM7831",
+                    "height": 3333
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "Schema braccio robotico.fzz",
+                    "modifiedDate": "2022-07-14 05:01:41.0",
+                    "downloadUrl": "https://content.instructables.com/F7R/4GIM/L5JM789I/F7R4GIML5JM789I.fzz",
+                    "id": "F7R4GIML5JM789I"
+                }
+            ],
+            "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step9/The-Electric-Circuit/",
+            "id": "SXD3EF1L5JM7AP2",
+            "title": "The Electric Circuit",
+            "body": "<p>Once the construction of the robotic arm is finished, it is time to move on to the electrical connections that require particular attention, especially in the case of motors.<\/p><p>Obviously, all the positives and negatives of the motors must be connected together and only the signal must travel individually to the respective Arduino pins<\/p><p>In addition to this, for the serial communication between the devices that mount the graphic interface it is also necessary to connect a bluetooth module HC05 which, in addition to being a leader in this type of field, is also very simple to connect.<\/p><p>Why bluetooth?&nbsp;Since the device that mounts the graphic interface is located less than 5cm from the Arduino, the best thing to do would have been to control the Arduino (always in serial communication) with the help of the USB port.&nbsp;In fact, it can also be controlled with the USB port as Arduino reads the incoming serial communication and does not care if it comes from Bluetooth or from the USB (so much so that it is also controllable from a computer)<\/p><p>The problem was that the device that mounts the GUI (an old Android phone) has the USB port at the bottom and I was unable (even with a 90-degree micro-USB cable) to fit everything back into the junction box.<\/p><p>Between the 5V and the negative of the Arduino, I added a 2200μF capacitor to counteract the voltage fluctuations due to the large current draw of the motors when carrying out \"against weight\" maneuvers<\/p><p>Last but not least, I've added a reset button that connects to the Arduino's GND and RESET pin<\/p><p>Remember that it is imperative that all negatives (GNDs) are linked together with a common negative.<\/p><p>Common negative that with the general positive wire (soldered to the JackDC connector) will supply power to everything from 5V to 7.2V MAX<\/p><p>As you can see from the photo then, I wanted to label every single wire inside the box with an inscription that would indicate what the wire is connected to both on one side and on the other so that in the future, if I had to make changes or carry out repairs) I won't have to force myself to remember.<\/p>",
+            "url": "https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step9/The-Electric-Circuit/"
+        },
+        {
+            "stepIndex": 10,
+            "wordCount": 164,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Immagine 2022-07-13 173825.png",
+                    "modifiedDate": "2022-07-14 05:36:22.0",
+                    "width": 960,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1Y/4059/L5JM79ZY/F1Y4059L5JM79ZY.png",
+                    "imageNotes": [],
+                    "id": "F1Y4059L5JM79ZY",
+                    "height": 1020
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "programma in testo.txt",
+                    "modifiedDate": "2022-07-14 05:37:09.0",
+                    "downloadUrl": "https://content.instructables.com/FC1/SQD1/L5JM7A3L/FC1SQD1L5JM7A3L.txt",
+                    "id": "FC1SQD1L5JM7A3L"
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "sketch_jul13a.ino",
+                    "modifiedDate": "2022-07-14 05:37:09.0",
+                    "downloadUrl": "https://content.instructables.com/FJP/4Y9G/L5JM7A3M/FJP4Y9GL5JM7A3M.ino",
+                    "id": "FJP4Y9GL5JM7A3M"
+                },
+                {
+                    "image": true,
+                    "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/S9DObWZRZ9w?feature=oembed\" title=\"Come funziona il CODICE di un BRACCIO ROBOTICO con ARDUINO e INTERFACCIA TOUCH - Spiegazione codice\" width=\"1024\"><\/iframe>",
+                    "downloadUrl": "https://content.instructables.com/F3W/X00A/LBP3DCBU/F3WX00ALBP3DCBU.jpg",
+                    "imageNotes": [],
+                    "embedAuthor": "3D Marz",
+                    "embedType": "VIDEO",
+                    "name": "Come funziona il CODICE di un BRACCIO ROBOTICO con ARDUINO e INTERFACCIA TOUCH - Spiegazione codice",
+                    "modifiedDate": "2022-12-15 05:52:59.0",
+                    "width": 480,
+                    "mosaic": false,
+                    "id": "F3WX00ALBP3DCBU",
+                    "embedResourceUrl": "https://www.youtube.com/watch?v=S9DObWZRZ9w",
+                    "embedHost": "YouTube",
+                    "height": 360
+                }
+            ],
+            "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step10/Arduino-Code/",
+            "id": "SMVIVIXL5JM7AP9",
+            "title": "Arduino Code",
+            "body": "<p>After you have connected all the wires and, I recommend, checked all the wires, it is time to write and load the code onto the board to start towards the end of the project.<\/p><p>The code you find in the two files (.ino and .txt) is made up of dozens and dozens of ideas from other projects that included serial communication as well as the use of arrays as well as the use of servomotors and for this I say a big thanks to the whole Arduino community that shares their projects because this is how you grow!<\/p><p>(I noticed that if I copy and paste the code on this page it slows down a lot so I prefer to share files)<\/p><p>Not being able to explain the steps in this article, I left many comments within the code to explain what the lines of code indicated are for and the video up here (which is in Italian but i added subtitles in English)<\/p>",
+            "url": "https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step10/Arduino-Code/"
+        },
+        {
+            "stepIndex": 11,
+            "wordCount": 139,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Schermata AppInventor.png",
+                    "modifiedDate": "2022-07-14 05:38:03.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FL5/6RS6/L5JM7A95/FL56RS6L5JM7A95.png",
+                    "imageNotes": [],
+                    "id": "FL56RS6L5JM7A95",
+                    "height": 861
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Schermata AppInventor2.png",
+                    "modifiedDate": "2022-07-14 05:38:05.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F8O/SZIB/L5JM7A96/F8OSZIBL5JM7A96.png",
+                    "imageNotes": [],
+                    "id": "F8OSZIBL5JM7A96",
+                    "height": 862
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "BraccioRobotico-06767.jpg",
+                    "modifiedDate": "2022-07-14 05:38:13.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F5L/U4LM/L5JM7A97/F5LU4LML5JM7A97.jpg",
+                    "imageNotes": [],
+                    "id": "F5LU4LML5JM7A97",
+                    "height": 3333
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "Firmware_app_Braccio_Robotico.apk",
+                    "modifiedDate": "2022-07-14 05:38:52.0",
+                    "downloadUrl": "https://content.instructables.com/FRJ/7GI2/L5JM7AD6/FRJ7GI2L5JM7AD6.apk",
+                    "id": "FRJ7GI2L5JM7AD6"
+                }
+            ],
+            "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step11/Graphical-Interface-Firmware/",
+            "id": "SOHPEMGL5JM7APE",
+            "title": "Graphical Interface Firmware",
+            "body": "<p>What hides under the screen (control panel) on the junction box is nothing more than an old smartphone I had at home (any device that mounts android and is touch is fine).<\/p><p>To program the graphical interface of the robotic arm I used MIT's \"App Inventor\" which is an online software as simple as it is functional divided into two: a part in which to build the graphical interface (GUI) and another in which, with one block diagram, actually program the app.<\/p><p>After all, the app just sends serial \"codes\" to the Arduino via bluetooth and then Arduino, with its code, manages everything.<\/p><p>Obviously, the serial codes can be customized as you wish, the important thing is that they are different from each other.<\/p><p>In the files you can find the Android installation file (.apk).<\/p><p><br><\/p><p> App Inventor file: https://drive.google.com/file/d/1Xm4hYGzjlBouyOLt3lqwWM5g4Z4gXo5T/view?usp=sharing<\/p>",
+            "url": "https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step11/Graphical-Interface-Firmware/"
+        },
+        {
+            "stepIndex": 12,
+            "wordCount": 31,
+            "files": [],
+            "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step12/Finished/",
+            "id": "S84Y44IL5JM7APK",
+            "title": "Finished!",
+            "body": "<p>And this article ends too, thank you so much if you have come to the end and I very much hope you enjoyed finding out how this project was made ❤️❤️❤️<\/p>",
+            "url": "https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step12/Finished/"
+        },
+        {
+            "stepIndex": 13,
+            "wordCount": 7,
+            "files": [{
+                "image": true,
+                "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/DUrNzM2hBog?feature=oembed\" title=\"Braccio Robotico Controllato Da Arduino E Interfaccia Touch - Voiceover Instructables\" width=\"1024\"><\/iframe>",
+                "downloadUrl": "https://content.instructables.com/FP1/EDEW/L5TM82RO/FP1EDEWL5TM82RO.jpg",
+                "imageNotes": [],
+                "embedAuthor": "3D Marz",
+                "embedType": "VIDEO",
+                "name": "Braccio Robotico Controllato Da Arduino E Interfaccia Touch - Voiceover Instructables",
+                "modifiedDate": "2022-07-20 08:18:57.0",
+                "width": 480,
+                "mosaic": false,
+                "id": "FP1EDEWL5TM82RO",
+                "embedResourceUrl": "https://www.youtube.com/watch?v=DUrNzM2hBog",
+                "embedHost": "YouTube",
+                "height": 360
+            }],
+            "showUrl": "/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step13/",
+            "id": "S2H4EAHL5TM82T5",
+            "title": "",
+            "body": "<p>This article is also available here: https://www.pcbway.com/project/shareproject/Arduino_Robotic_Arm_Controlled_by_Touch_Interface_596a5a9a.html<\/p>",
+            "url": "https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/step13/"
+        }
+    ],
+    "classifications": [
+        {
+            "channels": [{
+                "name": "arduino",
+                "title": "Arduino",
+                "type": "channel"
+            }],
+            "name": "circuits",
+            "title": "Circuits",
+            "type": "category"
+        },
+        {
+            "channels": [{
+                "name": "robotics",
+                "title": "Robotics",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "arduino",
+                "title": "Arduino",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "3d-printing",
+                "title": "3D Printing",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "3d-design",
+                "title": "3D Design",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        }
+    ],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/EHB3WB5L5JM74P6",
+    "modifiedDate": "2025-04-15 13:18:42.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": true,
+    "files": [],
+    "suppliesFiles": [],
+    "status": "PUBLISHED",
+    "featuredDate": "2022-07-14 06:21:27.0"
+}

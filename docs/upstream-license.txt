@@ -1,0 +1,6 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/Arduino-Robotic-Arm-Controlled-by-Touch-Interface/ by Maurizio Miscio.
+Covers the article text, the 13 attached STL, the hole template (DWG), the Fritzing file (FZZ), the attached sketch
+(sketch_jul13a.ino + programma in testo.txt), the attached Android APK and the author photos/diagram.
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+Hawkridge-modified copy of the sketch: firmware/robot_arm_touch/robot_arm_touch.ino, same licence, changes listed in its header.
